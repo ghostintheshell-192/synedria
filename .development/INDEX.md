@@ -1,6 +1,6 @@
 # INDEX - Synedria Development Documentation
 
-*Auto-generated: 2026-07-21 08:12*
+*Auto-generated: 2026-08-29 18:46*
 
 ---
 
@@ -19,8 +19,8 @@
 
 ### (root)/ (4 files)
 
-- [ARCHITECTURE.md](ARCHITECTURE.md) (4KB, 2026-07-21) **RECENT**
-- [INDEX.md](INDEX.md) (4KB, 2026-07-21) **RECENT**
+- [ARCHITECTURE.md](ARCHITECTURE.md) (4KB, 2026-08-29) **RECENT**
+- [INDEX.md](INDEX.md) (4KB, 2026-07-23)
 - [CURRENT-STATUS.md](CURRENT-STATUS.md) (2KB, 2026-07-04)
 - [README.md](README.md) (2KB, 2026-03-25)
 
@@ -36,7 +36,7 @@
 
 ### specs/implemented/ (1 files)
 
-- [10-certification-catalog.md](specs/implemented/10-certification-catalog.md) (10KB, 2026-07-19) **RECENT**
+- [10-certification-catalog.md](specs/implemented/10-certification-catalog.md) (10KB, 2026-07-19)
 
 ### specs/planned/ (9 files)
 
@@ -50,18 +50,19 @@
 - [08-check-in.md](specs/planned/08-check-in.md) (5KB, 2026-03-30)
 - [09-i18n.md](specs/planned/09-i18n.md) (5KB, 2026-03-30)
 
-### tech-debt/ (10 files)
+### tech-debt/ (11 files)
 
-- [README.md](tech-debt/README.md) (2KB, 2026-07-21) **RECENT**
-- [group-edit-missing.md](tech-debt/group-edit-missing.md) (3KB, 2026-07-21) **RECENT**
-- [untyped-supabase-client.md](tech-debt/untyped-supabase-client.md) (2KB, 2026-07-21) **RECENT**
-- [oauth-identities-not-linked.md](tech-debt/oauth-identities-not-linked.md) (3KB, 2026-07-20) **RECENT**
-- [certification-badge-prominent-layout.md](tech-debt/certification-badge-prominent-layout.md) (1KB, 2026-07-19) **RECENT**
-- [group-tag-model-single-and-coarse.md](tech-debt/group-tag-model-single-and-coarse.md) (3KB, 2026-07-19) **RECENT**
-- [onboarding-prompt-copy.md](tech-debt/onboarding-prompt-copy.md) (1KB, 2026-07-19) **RECENT**
-- [test-coverage-certification-catalog.md](tech-debt/test-coverage-certification-catalog.md) (2KB, 2026-07-19) **RECENT**
-- [test-coverage-group-objective.md](tech-debt/test-coverage-group-objective.md) (1KB, 2026-07-19) **RECENT**
-- [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (<1KB, 2026-03-25)
+- [README.md](tech-debt/README.md) (2KB, 2026-08-29) **RECENT**
+- [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (1KB, 2026-08-29) **RECENT**
+- [index-md-links-do-not-resolve.md](tech-debt/index-md-links-do-not-resolve.md) (3KB, 2026-08-29) **RECENT**
+- [group-edit-missing.md](tech-debt/group-edit-missing.md) (3KB, 2026-07-21)
+- [untyped-supabase-client.md](tech-debt/untyped-supabase-client.md) (2KB, 2026-07-21)
+- [oauth-identities-not-linked.md](tech-debt/oauth-identities-not-linked.md) (3KB, 2026-07-20)
+- [certification-badge-prominent-layout.md](tech-debt/certification-badge-prominent-layout.md) (1KB, 2026-07-19)
+- [group-tag-model-single-and-coarse.md](tech-debt/group-tag-model-single-and-coarse.md) (3KB, 2026-07-19)
+- [onboarding-prompt-copy.md](tech-debt/onboarding-prompt-copy.md) (1KB, 2026-07-19)
+- [test-coverage-certification-catalog.md](tech-debt/test-coverage-certification-catalog.md) (2KB, 2026-07-19)
+- [test-coverage-group-objective.md](tech-debt/test-coverage-group-objective.md) (1KB, 2026-07-19)
 
 ### reference/decisions/ (7 files)
 
@@ -79,7 +80,7 @@
 
 ### archive/completed/ (1 files)
 
-- [2026-07-20_production-schema-untracked.md](archive/completed/2026-07-20_production-schema-untracked.md) (5KB, 2026-07-21) **RECENT**
+- [2026-07-20_production-schema-untracked.md](archive/completed/2026-07-20_production-schema-untracked.md) (5KB, 2026-07-21)
 
 ---
 
@@ -97,14 +98,8 @@
 
 1. [ARCHITECTURE.md](ARCHITECTURE.md) (today)
 2. [README.md](tech-debt/README.md) (today)
-3. [INDEX.md](INDEX.md) (today)
-4. [2026-07-20_production-schema-untracked.md](archive/completed/2026-07-20_production-schema-untracked.md) (today)
-5. [group-edit-missing.md](tech-debt/group-edit-missing.md) (today)
-6. [untyped-supabase-client.md](tech-debt/untyped-supabase-client.md) (today)
-7. [oauth-identities-not-linked.md](tech-debt/oauth-identities-not-linked.md) (today)
-8. [10-certification-catalog.md](specs/implemented/10-certification-catalog.md) (1d ago)
-9. [certification-badge-prominent-layout.md](tech-debt/certification-badge-prominent-layout.md) (1d ago)
-10. [group-tag-model-single-and-coarse.md](tech-debt/group-tag-model-single-and-coarse.md) (1d ago)
+3. [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (today)
+4. [index-md-links-do-not-resolve.md](tech-debt/index-md-links-do-not-resolve.md) (today)
 
 ---
 

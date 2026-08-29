@@ -1,22 +1,44 @@
+---
+type: [bug|feature|refactor|performance|code-quality|testing|security]
+priority: [high|medium|low]
+status: open
+discovered: YYYY-MM-DD
+related: []
+related_decision: null  # Optional: link to reference/decisions/NNN-name.md
+report: null  # Optional: link to archive/analysis/YYYY-MM-DD_report_agent-name.md
+---
+
 # [Issue Title]
 
-**Status**: open | in-progress | resolved
-**Priority**: critical | high | medium | low
-**Created**: YYYY-MM-DD
-**Resolved**: -
+## Problem
 
-## Description
+[Description of the problem / objective]
 
-[What the issue is and why it matters]
+## Analysis
 
-## Impact
+[Root cause / investigation / context]
 
-[What is affected, what could go wrong]
+## Possible Solutions
 
-## Proposed Solution
+- **Option A**: [Description] - [Pros/Cons]
+- **Option B**: [Description] - [Pros/Cons]
+- **Option C**: [Description] - [Pros/Cons]
 
-[How to fix it]
+## Recommended Approach
+
+[Which option to prefer and why, or "To be determined"]
 
 ## Notes
 
-[Additional context, related issues, etc.]
+[Other considerations, temporary workarounds, links to relevant files]
+
+## Related Documentation
+
+- **Related Issues**: (if any in `related:` frontmatter)
+- **Architecture Decision**: (if linked via `related_decision:`)
+- **Agent Report**: (if created from agent finding via `report:`)
+- **Code Locations**: (link to specific files and line numbers)
+
+---
+
+📍 **Investigation Note**: Read [ARCHITECTURE.md](../ARCHITECTURE.md) to locate relevant files and understand the architectural context before starting your analysis.

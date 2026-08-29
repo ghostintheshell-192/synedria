@@ -14,8 +14,16 @@ status: [open|in-progress|resolved|closed|rejected]
 discovered: YYYY-MM-DD
 related: []  # List of related issue filenames
 related_decision: null  # Optional: link to reference/decisions/ADR-NNN-name.md
+report: null  # Optional: link to archive/analysis/YYYY-MM-DD_report_agent-name.md
 ---
 ```
+
+The frontmatter is not decoration: `update-tech-debt-index.py` reads `priority`
+and `status` from it to build the index below, and the
+`03-archive-resolved-issues` pre-commit hook reads `status` to decide what to
+archive. An issue file without frontmatter is invisible to both — it will not
+appear in the index and it will never auto-archive. Always start from
+`_TEMPLATE.md`.
 
 ## Workflow
 
@@ -40,7 +48,7 @@ moves the file to `../archive/completed/` with a date prefix.
 
 ## Current Issues by Priority
 
-*Auto-updated: 2026-07-21 08:12*
+*Auto-updated: 2026-08-29 18:46*
 
 **Critical Priority:**
 - `group-edit-missing.md` - No group-edit flow — referent cannot change a group after creation
@@ -56,6 +64,7 @@ moves the file to `../archive/completed/` with a date prefix.
 
 **Low Priority:**
 - `certification-badge-prominent-layout.md` - Prominent certification badge takes a full row on the group page
+- `index-md-links-do-not-resolve.md` - INDEX.md links do not resolve, and will break harder on Windows
 - `onboarding-prompt-copy.md` - Onboarding profile-completion copy needs improvement
 
 ## Integration with Reference Documentation

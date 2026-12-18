@@ -29,6 +29,9 @@ High-impact architecture decisions (ADR `Impact ≥ high`) are auto-generated fr
   - `reference/decisions/` - ADRs
 - **[docs/](docs/)** - Public documentation
 - **[.personal/](.personal/)** - Personal notes (not tracked)
+- **`.memory-bank/journal/`** - Private repository of its own
+  (`ghostintheshell-192/synedria-memory`), ignored by this one: session handoffs
+  and a copy of Claude's project memory. See Session Start in `rules/workflow.md`.
 
 ---
 

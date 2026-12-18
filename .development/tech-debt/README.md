@@ -48,7 +48,7 @@ moves the file to `../archive/completed/` with a date prefix.
 
 ## Current Issues by Priority
 
-*Auto-updated: 2026-12-19 00:43*
+*Auto-updated: 2026-12-19 00:54*
 
 **Critical Priority:**
 - `group-edit-missing.md` - No group-edit flow — referent cannot change a group after creation

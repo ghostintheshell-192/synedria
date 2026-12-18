@@ -1,6 +1,6 @@
 # INDEX - Synedria Development Documentation
 
-*Auto-generated: 2026-08-29 18:46*
+*Auto-generated: 2026-12-19 00:40*
 
 ---
 
@@ -19,8 +19,8 @@
 
 ### (root)/ (4 files)
 
-- [ARCHITECTURE.md](ARCHITECTURE.md) (4KB, 2026-08-29) **RECENT**
-- [INDEX.md](INDEX.md) (4KB, 2026-07-23)
+- [ARCHITECTURE.md](ARCHITECTURE.md) (4KB, 2026-12-19) **RECENT**
+- [INDEX.md](INDEX.md) (4KB, 2026-12-19) **RECENT**
 - [CURRENT-STATUS.md](CURRENT-STATUS.md) (2KB, 2026-07-04)
 - [README.md](README.md) (2KB, 2026-03-25)
 
@@ -52,9 +52,9 @@
 
 ### tech-debt/ (11 files)
 
-- [README.md](tech-debt/README.md) (2KB, 2026-08-29) **RECENT**
-- [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (1KB, 2026-08-29) **RECENT**
-- [index-md-links-do-not-resolve.md](tech-debt/index-md-links-do-not-resolve.md) (3KB, 2026-08-29) **RECENT**
+- [README.md](tech-debt/README.md) (3KB, 2026-12-19) **RECENT**
+- [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (1KB, 2026-08-29)
+- [index-md-links-do-not-resolve.md](tech-debt/index-md-links-do-not-resolve.md) (3KB, 2026-08-29)
 - [group-edit-missing.md](tech-debt/group-edit-missing.md) (3KB, 2026-07-21)
 - [untyped-supabase-client.md](tech-debt/untyped-supabase-client.md) (2KB, 2026-07-21)
 - [oauth-identities-not-linked.md](tech-debt/oauth-identities-not-linked.md) (3KB, 2026-07-20)
@@ -98,8 +98,7 @@
 
 1. [ARCHITECTURE.md](ARCHITECTURE.md) (today)
 2. [README.md](tech-debt/README.md) (today)
-3. [_TEMPLATE.md](tech-debt/_TEMPLATE.md) (today)
-4. [index-md-links-do-not-resolve.md](tech-debt/index-md-links-do-not-resolve.md) (today)
+3. [INDEX.md](INDEX.md) (today)
 
 ---
 

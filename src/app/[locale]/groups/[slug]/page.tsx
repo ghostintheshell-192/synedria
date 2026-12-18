@@ -463,7 +463,15 @@ export default async function GroupPage({
           <h2 className="mb-4 text-sm font-medium text-stone-500 dark:text-stone-400">
             {t("groupManagement")}
           </h2>
-          <div className="flex gap-6">
+          <div className="flex items-center gap-6">
+            {isReferent && isOpen && (
+              <Link
+                href={`/groups/${group.slug}/edit`}
+                className="text-sm font-medium text-amber-700 underline hover:text-amber-600 dark:text-amber-500 dark:hover:text-amber-400"
+              >
+                {t("editGroup")}
+              </Link>
+            )}
             <LeaveGroupButton
               groupId={group.id}
               userId={user.id}
